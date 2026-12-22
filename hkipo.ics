@@ -4,6 +4,18 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:HK IPO Day: 4 Companies Listing
+TRIGGER:PT30M
+END:VALARM
+DESCRIPTION:共4家公司上市:\n1. 精宝测控 (03257) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 36.83\n📊 发行股数: 0.95亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n2. 优艾智合机器人 (03671) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 16.20\n📊 发行股数: 2.78亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n3. 曦华科技 (06155) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n4. 芯天下 (06678) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 34.4-51.4\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
+DURATION:P1D
+DTSTART:20261221T000000Z
+SUMMARY:HK IPO Day: 4 Companies Listing
+UID:56bbf381-5233-4275-a6b2-621976e0d4b7@56bb.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:HK IPO Day: 2 Companies Listing
 TRIGGER:PT30M
 END:VALARM
@@ -11,24 +23,6 @@ DESCRIPTION:共2家公司上市:\n1. 昆仑新材 (03917) [主板]\n   📅 IPO�
 DURATION:P1D
 DTSTART:20261218T000000Z
 SUMMARY:HK IPO Day: 2 Companies Listing
-UID:0ccb0321-3a34-40fd-a0a2-36cd34587d86@0ccb.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: HK IPO: 曦华科技 (06155) [主板] 明天开始
-TRIGGER:P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:HK IPO: 曦华科技 (06155) [主板]
-TRIGGER:PT30M
-END:VALARM
-CATEGORIES:UPCOMING_LISTING,Hong Kong IPO,主板
-DESCRIPTION:📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
-DURATION:P1D
-DTSTART:20261221T000000Z
-SUMMARY:HK IPO: 曦华科技 (06155) [主板]
-UID:7b1393f6-5def-4868-8ea6-6200929960c6@7b13.org
+UID:061750f9-f035-4b03-962f-3ea951a80ed9@0617.org
 END:VEVENT
 END:VCALENDAR

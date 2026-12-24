@@ -4,18 +4,6 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:HK IPO Day: 4 Companies Listing
-TRIGGER:PT30M
-END:VALARM
-DESCRIPTION:共4家公司上市:\n1. 精宝测控 (03257) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 36.83\n📊 发行股数: 0.95亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n2. 优艾智合机器人 (03671) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 16.20\n📊 发行股数: 2.78亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n3. 曦华科技 (06155) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n4. 芯天下 (06678) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 34.4-51.4\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
-DURATION:P1D
-DTSTART:20261221T000000Z
-SUMMARY:HK IPO Day: 4 Companies Listing
-UID:d9cdc539-c44d-46ff-b95a-8880ccbc9248@d9cd.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
 DESCRIPTION:HK IPO Day: 2 Companies Listing
 TRIGGER:PT30M
 END:VALARM
@@ -23,6 +11,18 @@ DESCRIPTION:共2家公司上市:\n1. 昆仑新材 (03917) [主板]\n   📅 IPO�
 DURATION:P1D
 DTSTART:20261218T000000Z
 SUMMARY:HK IPO Day: 2 Companies Listing
-UID:66160709-c7a4-4cff-9c27-eb353506dd72@6616.org
+UID:45de4407-904c-41ae-b3a7-33d8ff878860@45de.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HK IPO Day: 4 Companies Listing
+TRIGGER:PT30M
+END:VALARM
+DESCRIPTION:共4家公司上市:\n1. 精宝测控 (03257) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 36.83\n📊 发行股数: 0.95亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n2. 优艾智合机器人 (03671) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 16.20\n📊 发行股数: 2.78亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n3. 曦华科技 (06155) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n4. 芯天下 (06678) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 34.4-51.4\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
+DURATION:P1D
+DTSTART:20261221T000000Z
+SUMMARY:HK IPO Day: 4 Companies Listing
+UID:62417a45-7059-4c22-bb2f-c22fc6ed2cbe@6241.org
 END:VEVENT
 END:VCALENDAR

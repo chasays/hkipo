@@ -7,22 +7,28 @@ ACTION:DISPLAY
 DESCRIPTION:HK IPO Day: 2 Companies Listing
 TRIGGER:PT30M
 END:VALARM
-DESCRIPTION:共2家公司上市:\n1. 昆仑新材 (03917) [主板]\n   📅 IPO周期: 2026-12-18 至 2026-12-29\n⏰ 申购截止: 2026-12-23\n💰 价格区间: 9.03\n💵 发行价: 9.030\n📊 发行股数: 4.46亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中信建投\n🔗 参考公司: 天奈科技\n2. 瑶芯微 (09875) [主板]\n   📅 IPO周期: 2026-12-18 至 2026-12-29\n⏰ 申购截止: 2026-12-23\n💰 价格区间: 25-32\n💵 发行价: 26.400\n📊 发行股数: 1.89亿股\n🏢 市场: 主板\n🏛️ 保荐人: 华泰国际\n🔗 参考公司: 富瀚微‌
+DESCRIPTION:共2家公司上市:\n1. 曦华科技 (06155) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n💵 发行价: 38.880\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: 富瀚微‌\n2. 芯天下 (06678) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 34.4-51.4\n💵 发行价: 37.880\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: 长鑫科技
 DURATION:P1D
-DTSTART:20261218T000000Z
+DTSTART:20261221T000000Z
 SUMMARY:HK IPO Day: 2 Companies Listing
-UID:5440e1de-23f5-4cdc-9cc3-cb13e129e278@5440.org
+UID:1d8288f4-9128-42bc-8511-d4003228fc3c@1d82.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:HK IPO Day: 4 Companies Listing
+DESCRIPTION:提醒: HK IPO: 豪特科技 (03921) [主板] 明天开始
+TRIGGER:P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HK IPO: 豪特科技 (03921) [主板]
 TRIGGER:PT30M
 END:VALARM
-DESCRIPTION:共4家公司上市:\n1. 精宝测控 (03257) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 36.83\n📊 发行股数: 0.95亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n2. 优艾智合机器人 (03671) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 16.20\n📊 发行股数: 2.78亿股\n🏢 市场: 主板\n🏛️ 保荐人: 中金公司\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n3. 曦华科技 (06155) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>\n4. 芯天下 (06678) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 34.4-51.4\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
+CATEGORIES:UPCOMING_LISTING,Hong Kong IPO,主板
+DESCRIPTION:📅 IPO周期: 2026-12-30 至 2027-01-12\n⏰ 申购截止: 2027-01-07\n💰 价格区间: 20.24-25.46\n📊 发行股数: 1.24亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
 DURATION:P1D
-DTSTART:20261221T000000Z
-SUMMARY:HK IPO Day: 4 Companies Listing
-UID:1a2e0422-f1fa-4728-95f0-4b05d4e691f6@1a2e.org
+DTSTART:20261230T000000Z
+SUMMARY:HK IPO: 豪特科技 (03921) [主板]
+UID:c8f3d1c9-6347-4ab9-9a62-891684c4c103@c8f3.org
 END:VEVENT
 END:VCALENDAR

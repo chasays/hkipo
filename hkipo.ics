@@ -4,14 +4,20 @@ PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:HK IPO Day: 2 Companies Listing
+DESCRIPTION:提醒: HK IPO: 哥瑞利 (02887) [主板] 明天开始
+TRIGGER:P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:HK IPO: 哥瑞利 (02887) [主板]
 TRIGGER:PT30M
 END:VALARM
-DESCRIPTION:共2家公司上市:\n1. 曦华科技 (06155) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 38.88\n💵 发行价: 38.880\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 农银国际\n🔗 参考公司: 富瀚微‌\n2. 芯天下 (06678) [主板]\n   📅 IPO周期: 2026-12-21 至 2026-12-30\n⏰ 申购截止: 2026-12-24\n💰 价格区间: 34.4-51.4\n💵 发行价: 37.880\n📊 发行股数: 1.16亿股\n🏢 市场: 主板\n🏛️ 保荐人: 广发证券\n🔗 参考公司: 长鑫科技
+CATEGORIES:UPCOMING_LISTING,Hong Kong IPO,主板
+DESCRIPTION:📅 IPO周期: 2026-12-31 至 2027-01-11\n⏰ 申购截止: 2027-01-06\n💰 价格区间: 66.13-77.63\n📊 发行股数: 0.67亿股\n🏢 市场: 主板\n🏛️ 保荐人: 国泰海通\n🔗 参考公司: <a href="/setting/member/">会员</>\n🟢 绿鞋: <a href="/setting/member/">会员</>
 DURATION:P1D
-DTSTART:20261221T000000Z
-SUMMARY:HK IPO Day: 2 Companies Listing
-UID:1d8288f4-9128-42bc-8511-d4003228fc3c@1d82.org
+DTSTART:20261231T000000Z
+SUMMARY:HK IPO: 哥瑞利 (02887) [主板]
+UID:268d2c7a-773a-4a5a-b628-81f28f763c02@268d.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -29,6 +35,6 @@ DESCRIPTION:📅 IPO周期: 2026-12-30 至 2027-01-12\n⏰ 申购截止: 2027-01
 DURATION:P1D
 DTSTART:20261230T000000Z
 SUMMARY:HK IPO: 豪特科技 (03921) [主板]
-UID:c8f3d1c9-6347-4ab9-9a62-891684c4c103@c8f3.org
+UID:10988296-b5de-4dd0-b0da-5b493c73b93f@1098.org
 END:VEVENT
 END:VCALENDAR
